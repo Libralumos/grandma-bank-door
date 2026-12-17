@@ -1,10 +1,10 @@
 from pathlib import Path
 
-SEGMENTS = [
+PARTS = [
     "Grandma, I guard the bank's front door from burglars who never leave their couches,",
     "then write reports proving the door stayed shut.",
 ]
-ENTRY = " ".join(SEGMENTS)
+ENTRY = " ".join(PARTS)
 
 
 def write_entry():
